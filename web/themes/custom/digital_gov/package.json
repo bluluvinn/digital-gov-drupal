@@ -32,8 +32,8 @@
   },
   "license": "",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.632.0",
-    "@prantlf/jsonlint": "^14.0.3",
+    "@aws-sdk/client-s3": "^3.1024.0",
+    "@prantlf/jsonlint": "^17.0.1",
     "@uswds/uswds": "^3.7.1",
     "autoprefixer": "^10.4.16",
     "concurrently": "^9.1.2",
@@ -54,7 +54,7 @@
     "sass": "^1.69.7",
     "sass-embedded": "^1.69.7",
     "sharp": "^0.33.3",
-    "terser-webpack-plugin": "^5.3.10",
+    "terser-webpack-plugin": "^5.4.0",
     "webpack-stream": "^7.0.0"
   },
   "devDependencies": {
